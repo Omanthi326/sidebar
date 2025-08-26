@@ -1,0 +1,14 @@
+.container{
+    display: flex;
+}
+
+.menu{
+    flex: 1;
+    background-color: #FFFFFF;
+    padding: 153px;
+    width: 250px;
+}
+
+.content{
+    flex: 4;
+}
